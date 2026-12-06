@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pem
+*.key
+all_prices.csv
+roll29_outputs/
