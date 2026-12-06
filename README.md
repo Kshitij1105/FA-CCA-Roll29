@@ -20,10 +20,11 @@ This project analyses five assigned Indian equities—ADANIPORTS, TECHM, SIEMENS
 - `FA_CCA_Roll29.ipynb`: Colab notebook for downloading data, analyses and charts.
 - `FA_CCA_Roll29_Snowflake.sql`: Core Snowflake setup, preparation and analytics.
 - `SUPPLEMENTAL_ANALYSES.sql`: Additional Sortino, ranking, drawdown and rolling-correlation queries.
-- `screenshots/`: Evidence screenshots from Snowflake and Colab sessions.
-- `charts/`: Colour charts prepared for printing.
-- `docs/`: Final report in PDF and editable DOCX formats.
+- `FA_CCA_Roll29_Analysis.py`: Reproducible Python workflow for data download, return analytics, VaR, portfolio optimization and colour charts.
 - `requirements.txt`: Python package requirements.
+- `.gitignore`: Excludes credentials, keys, generated raw data and local output folders.
+
+**Report and evidence files:** The PDF/DOCX report and screenshot/chart collection have been prepared as separate downloads in the ChatGPT conversation. They are not yet stored in this GitHub repository. The original `all_prices.csv` and the full executed Snowsight worksheet `KSHITIJ.sql` also need to be added before final submission.
 
 ## Execution
 1. Open the notebook in Google Colab.
