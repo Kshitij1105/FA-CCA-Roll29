@@ -1,0 +1,9 @@
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+snowflake-connector-python[pandas]
+scipy
+jupyter
